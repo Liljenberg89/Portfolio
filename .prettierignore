@@ -16,13 +16,9 @@ package-lock.json
 .claude/hooks/format-file.mjs
 .claude/hooks/guard-agent.mjs
 .claude/hooks/guard-bash.mjs
-.claude/hooks/guard-npm.mjs
 .claude/hooks/lib.mjs
-.claude/hooks/npm-lib.mjs
-.claude/hooks/package-report.mjs
 .claude/hooks/protect-files.mjs
 .claude/hooks/quality-gate.mjs
-.claude/hooks/record-npm.mjs
 .claude/hooks/session-context.mjs
 .claude/rules/standard/backend.md
 .claude/rules/standard/frontend.md
@@ -47,7 +43,6 @@ package-lock.json
 .claude/skills/security-check/SKILL.md
 .claude/skills/write-adr/SKILL.md
 .claude/skills/write-prd/SKILL.md
-.claude/trusted-packages.json
 .github/workflows/samma-skrot.yml
 plan/prompt.md
 scripts/auto-pilot.sh
